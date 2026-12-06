@@ -22,7 +22,7 @@ GitHub 仓库页面点击 **Code → Download ZIP**。其中 `packaging-3d/` 是
 
 ## SVG、Inkscape、PPT、find-skills 的边界
 
-- 建筑线稿 SVG 的脚本与成品在另一个仓库：<https://github.com/chendisi/svg-path-lineart-handoff>。它是特定建筑的路径绘制脚本。
+- 建筑线稿 SVG 的脚本与成品在本仓库根目录：<https://github.com/chendisi/svg-path-lineart-handoff>。它是特定建筑的路径绘制脚本。
 - 编辑 SVG 可用 Inkscape 官方稳定版：<https://inkscape.org/release/>。自动描摹位图需人工核对，不保证原稿完全准确。
 - 本机有 `ppt-master` Skill，官方仓库：<https://github.com/hugohe3/ppt-master>；它是 PPT 制作工具，不是本次 Blender 礼盒或 SVG 线稿使用的 Skill。
 - 本机核查时**没有安装 `find-skills` Skill**，此前也未用它实测筛选“最好的 SVG 编辑 Skill”。其上游仓库：<https://github.com/vercel-labs/skills/tree/main/skills/find-skills>。GitHub 搜到的 SVG Skill 只能视为候选，不能当作已验证的最佳方案。
